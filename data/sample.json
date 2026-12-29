@@ -1,0 +1,71 @@
+{
+  "participants": [
+    {
+      "id": "P1",
+      "name": "Sample Participant One",
+      "organization": "Community Team A"
+    },
+    {
+      "id": "P2",
+      "name": "Sample Participant Two",
+      "organization": "Community Team A"
+    },
+    {
+      "id": "P3",
+      "name": "Sample Participant Three",
+      "organization": "Community Team B"
+    },
+    {
+      "id": "P4",
+      "name": "Sample Participant Four",
+      "organization": ""
+    }
+  ],
+  "sessions": [
+    {
+      "id": "S1",
+      "title": "Basic first aid",
+      "date": "2027-02-02",
+      "start_time": "09:00",
+      "end_time": "12:00",
+      "venue": "Training Room 1",
+      "capacity": 3,
+      "enrolled": [
+        "P1",
+        "P2",
+        "P3"
+      ],
+      "attended": [
+        "P1",
+        "P2"
+      ]
+    },
+    {
+      "id": "S2",
+      "title": "Data protection basics",
+      "date": "2027-02-02",
+      "start_time": "11:00",
+      "end_time": "13:00",
+      "venue": "Training Room 1",
+      "capacity": 10,
+      "enrolled": [
+        "P4"
+      ],
+      "attended": []
+    },
+    {
+      "id": "S3",
+      "title": "Community mobilisation",
+      "date": "2027-02-03",
+      "start_time": "10:00",
+      "end_time": "13:00",
+      "venue": "Hall",
+      "capacity": 20,
+      "enrolled": [
+        "P1",
+        "P2"
+      ],
+      "attended": []
+    }
+  ]
+}
