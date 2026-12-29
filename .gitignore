@@ -1,0 +1,5 @@
+trainplan.json
+*.gem
+.bundle/
+coverage/
+.DS_Store
